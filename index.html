@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>橄欖樹下 L'Olivier Brunch &amp; Garden｜台南安平地中海早午餐與花園餐廳</title>
+  <meta name="description" content="位於台南安平的「橄欖樹下 L'Olivier Brunch & Garden」，是一座被陽光、老橄欖樹與香草植物包圍的地中海早午餐花園餐廳。提供北非番茄燉蛋、檸檬香草烤半雞、希臘沙拉與手沖飲品，邀您體驗白日慢食時光。">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="橄欖樹下 L'Olivier Brunch & Garden｜台南安平地中海早午餐">
+  <meta property="og:description" content="在台南安平的陽光花園裡，品嚐現烤酸種麵包、地中海早午餐與地中海慢食料理。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="assets/images/hero.webp">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- 1. 頂部公告條 -->
+  <div class="announcement-bar" role="region" aria-label="營業資訊公告">
+    <div class="container announcement-inner">
+      <span class="dot-accent" aria-hidden="true"></span>
+      <p>每日日光營業 08:30 – 16:30（最後點餐 15:30）｜每週二花園休園｜台南市安平區安北路 188 巷 12 號</p>
+      <span class="dot-accent" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <!-- 2. 導覽列 -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="橄欖樹下首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M16 24V10M16 14C12 14 10 11 10 8C13 8 16 10 16 14ZM16 17C20 17 22 14 22 11C19 11 16 13 16 17Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>橄欖樹下</strong>
+          <small>L'Olivier Brunch &amp; Garden</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a href="#signatures">招牌菜色</a></li>
+          <li><a href="#about">花園故事</a></li>
+          <li><a href="#menu">日光菜單</a></li>
+          <li><a href="#reviews">食客口碑</a></li>
+          <li><a href="#faq">常見問題</a></li>
+        </ul>
+        <a href="#reservation" class="btn btn-primary nav-cta">預約花園座位</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. Hero 左右分割（左文案右拱門照片） -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content fade-in">
+          <span class="eyebrow">台南安平 · 地中海早午餐花園</span>
+          <h1>在安平的陽光裡，<br>慢慢吃一頓地中海早午餐。</h1>
+          <p class="hero-desc">
+            推開白色木門，迎面是迷迭香、百里香與老橄欖樹的微風。「橄欖樹下」把南歐與地中海沿岸的陽光餐桌搬進安平老街巷弄，只營業白日，用初榨橄欖油、手工酸種麵包與當季鮮蔬，陪您度過不趕時間的上午與午後。
+          </p>
+          <div class="hero-actions">
+            <a href="#reservation" class="btn btn-primary">立即線上訂位</a>
+            <a href="#menu" class="btn btn-outline">瀏覽日光菜單</a>
+          </div>
+          <dl class="hero-highlights">
+            <div>
+              <dt>陽光庭園</dt>
+              <dd>32 席戶外與採光玻璃屋</dd>
+            </div>
+            <div>
+              <dt>每日現烤</dt>
+              <dd>天然酵母酸種與皮塔餅</dd>
+            </div>
+            <div>
+              <dt>產地直送</dt>
+              <dd>台南小農蔬果與安平海味</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media fade-in">
+          <div class="arch-frame hero-arch">
+            <img
+              src="assets/images/hero.webp"
+              alt="橄欖樹下 L'Olivier Brunch & Garden 陽光灑落的地中海花園早午餐餐桌與拱門庭園"
+              width="720"
+              height="900"
+            >
+          </div>
+          <div class="hero-badge" aria-hidden="true">
+            <span class="badge-label">白日慢食</span>
+            <strong>08:30 – 16:30</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- 有機波浪裝飾 -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+          <path d="M0,36 C240,72 480,0 720,36 C960,72 1200,12 1440,36 L1440,72 L0,72 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 4. 跑馬燈字條 -->
+    <section class="marquee-section" aria-label="餐廳特色標語">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>初榨橄欖油料理</span>
+          <span class="marquee-dot" aria-hidden="true">●</span>
+          <span>每日現烤酸種麵包</span>
+          <span class="marquee-dot" aria-hidden="true">●</span>
+          <span>安平陽光花園早午餐</span>
+          <span class="marquee-dot" aria-hidden="true">●</span>
+          <span>手摘香草與柑橘清香</span>
+          <span class="marquee-dot" aria-hidden="true">●</span>
+          <span>寵物友善戶外草坪</span>
+          <span class="marquee-dot" aria-hidden="true">●</span>
+          <span>地中海慢食哲學</span>
+          <span class="marquee-dot" aria-hidden="true">●</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>初榨橄欖油料理</span>
+          <span class="marquee-dot">●</span>
+          <span>每日現烤酸種麵包</span>
+          <span class="marquee-dot">●</span>
+          <span>安平陽光花園早午餐</span>
+          <span class="marquee-dot">●</span>
+          <span>手摘香草與柑橘清香</span>
+          <span class="marquee-dot">●</span>
+          <span>寵物友善戶外草坪</span>
+          <span class="marquee-dot">●</span>
+          <span>地中海慢食哲學</span>
+          <span class="marquee-dot">●</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 招牌菜色橫向捲動卡片列 -->
+    <section class="section signatures-section" id="signatures">
+      <div class="container">
+        <div class="section-header fade-in">
+          <div>
+            <span class="eyebrow">日光主廚推薦</span>
+            <h2>六道必嚐地中海招牌</h2>
+          </div>
+          <p class="section-lead">左右滑動探索我們最受歡迎的早午餐與午間料理，每一道都帶著橄欖油與陽光的香氣。</p>
+        </div>
+
+        <div class="signatures-scroll" role="region" aria-label="招牌菜色橫向捲動列表">
+          <article class="dish-card fade-in">
+            <div class="dish-thumb">
+              <img src="assets/images/dish-1.webp" alt="北非番茄燉蛋佐酸種麵包，鑄鐵鍋盛裝濃郁番茄紅椒醬與半熟水波蛋" loading="lazy">
+              <span class="dish-tag">早午餐人氣</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>北非番茄燉蛋佐酸種麵包</h3>
+                <span class="price-pill">NT$ 320</span>
+              </div>
+              <p>慢火熬煮的牛番茄、甜椒與孜然香料醬，打入放牧土雞蛋烘烤至半熟，搭配酥脆手工酸種麵包沾食。</p>
+            </div>
+          </article>
+
+          <article class="dish-card fade-in">
+            <div class="dish-thumb">
+              <img src="assets/images/dish-2.webp" alt="鷹嘴豆泥與烤皮塔餅拼盤，淋上初榨橄欖油與紅椒粉的滑順鷹嘴豆泥" loading="lazy">
+              <span class="dish-tag">純植共享</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>鷹嘴豆泥與烤皮塔餅拼盤</h3>
+                <span class="price-pill">NT$ 260</span>
+              </div>
+              <p>綿密白芝麻鷹嘴豆泥淋上冷壓初榨橄欖油與烤松子，佐溫熱蓬鬆的現烤皮塔餅與醃漬橄欖。</p>
+            </div>
+          </article>
+
+          <article class="dish-card fade-in">
+            <div class="dish-thumb">
+              <img src="assets/images/dish-3.webp" alt="檸檬香草烤半雞，金黃酥脆雞皮搭配烤檸檬與迷迭香" loading="lazy">
+              <span class="dish-tag">午間主菜</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>檸檬香草烤半雞</h3>
+                <span class="price-pill">NT$ 480</span>
+              </div>
+              <p>以花園現摘迷迭香、百里香與黃檸檬醃漬 24 小時，高溫烘烤鎖住肉汁，佐油封蒜頭與烤季節時蔬。</p>
+            </div>
+          </article>
+
+          <article class="dish-card fade-in">
+            <div class="dish-thumb">
+              <img src="assets/images/dish-4.webp" alt="番茄海鮮燉飯，鋪滿鮮蝦、淡菜與透抽的橙紅地中海燉飯" loading="lazy">
+              <span class="dish-tag">安平海味</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>番茄海鮮燉飯</h3>
+                <span class="price-pill">NT$ 520</span>
+              </div>
+              <p>結合安平港當日鮮蝦、透抽與飽滿淡菜，以番紅花及番茄高湯慢煨義大利米，保留彈牙米心與海潮鮮甜。</p>
+            </div>
+          </article>
+
+          <article class="dish-card fade-in">
+            <div class="dish-thumb">
+              <img src="assets/images/dish-5.webp" alt="希臘鄉村沙拉佐菲達起司，色彩繽紛的小番茄、小黃瓜與塊狀菲達起司" loading="lazy">
+              <span class="dish-tag">清爽開胃</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>希臘鄉村沙拉佐菲達起司</h3>
+                <span class="price-pill">NT$ 280</span>
+              </div>
+              <p>嚴選台南鹽地小番茄、脆口小黃瓜、紫洋蔥與卡拉瑪塔橄欖，放上整塊羊乳菲達起司與奧勒岡油醋。</p>
+            </div>
+          </article>
+
+          <article class="dish-card fade-in">
+            <div class="dish-thumb">
+              <img src="assets/images/dish-6.webp" alt="開心果蜂蜜希臘優格杯，層層疊上濃稠優格、烤堅果與金黃蜂蜜" loading="lazy">
+              <span class="dish-tag">輕甜收尾</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row">
+                <h3>開心果蜂蜜希臘優格杯</h3>
+                <span class="price-pill">NT$ 220</span>
+              </div>
+              <p>濾除多餘乳清的自製濃郁希臘優格，拌入台南龍眼蜜、烤香的西西里開心果碎與季節無花果。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 關於我們（照片＋文字錯落） -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media fade-in">
+          <div class="arch-frame about-arch">
+            <img
+              src="assets/images/about.webp"
+              alt="橄欖樹下餐廳庭院景觀，白牆、陶土花盆與陽光下的木質長桌"
+              loading="lazy"
+              width="640"
+              height="800"
+            >
+          </div>
+          <div class="about-floating-note">
+            <strong>一棵老橄欖樹的邀約</strong>
+            <p>把安平的日光與海風，寫進每日的早午餐盤裡。</p>
+          </div>
+        </div>
+
+        <div class="about-content fade-in">
+          <span class="eyebrow">關於橄欖樹下</span>
+          <h2>不是匆忙的咖啡廳，<br>而是一座能深呼吸的花園。</h2>
+          <p>
+            三年前，我們在台南安平的老宅院裡種下一棵銀葉橄欖樹，拆掉厚重的鐵窗，讓南台灣的陽光毫無保留地照進屋內。
+          </p>
+          <p>
+            地中海飲食的靈魂，在於「新鮮原型食物」與「分享的喜悅」。我們與台南在地小農合作，清晨採收的芝麻葉與小番茄，搭配西班牙冷壓橄欖油與自家培養的老麵酸種，只為了讓您在早晨醒來後，吃進身體最無負擔的美味。
+          </p>
+
+          <ul class="about-pillars">
+            <li>
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>白日專屬的日光節奏</h3>
+                <p>每天清晨八點半開門，午後四點半歇業，把最明亮溫柔的時光留給餐桌與聊天。</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>院子裡的現摘香草園</h3>
+                <p>迷迭香、薄荷、羅勒與檸檬葉皆種植於庭園陶盆中，現摘入菜與調飲，香氣最純粹。</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>友善毛孩與親子共餐</h3>
+                <p>戶外庭園備有遮陽傘與飲水碗，歡迎帶著毛孩與家人一同在樹蔭下享受早午餐。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 菜單列表（點線引導價格的傳統菜單排版，分類頁籤切換） -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header center fade-in">
+          <span class="eyebrow">季節日光菜單</span>
+          <h2>地中海餐桌的每日風味</h2>
+          <p class="section-lead">所有餐點皆為現點現做，內用均附低消一杯飲品或一份主餐，不收服務費。</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="菜單分類">
+          <button class="menu-tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-brunch" id="tab-brunch" data-target="panel-brunch">
+            早午餐
+          </button>
+          <button class="menu-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-mains" id="tab-mains" data-target="panel-mains">
+            主菜
+          </button>
+          <button class="menu-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-desserts" id="tab-desserts" data-target="panel-desserts">
+            甜點與飲品
+          </button>
+        </div>
+
+        <div class="menu-board fade-in">
+          <!-- 分類一：早午餐 -->
+          <div class="menu-panel active" id="panel-brunch" role="tabpanel" aria-labelledby="tab-brunch">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">北非番茄燉蛋佐酸種麵包 <span class="badge-star">招牌</span></span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 320</span>
+                </div>
+                <p class="menu-desc">香料番茄紅椒醬、放牧半熟雙蛋、菲達起司碎、兩片現烤手工酸種麵包。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">鷹嘴豆泥與烤皮塔餅拼盤 <span class="badge-star">招牌</span></span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 260</span>
+                </div>
+                <p class="menu-desc">初榨橄欖油鷹嘴豆泥、烤松子、自製皮塔餅、醃漬橄欖與鮮脆蔬菜棒。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">希臘鄉村沙拉佐菲達起司 <span class="badge-star">招牌</span></span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 280</span>
+                </div>
+                <p class="menu-desc">鹽地小番茄、小黃瓜、卡拉瑪塔橄欖、羊乳菲達起司與奧勒岡檸檬油醋。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">油漬鮭魚酪梨酸種開放吐司</span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 360</span>
+                </div>
+                <p class="menu-desc">蒔蘿醃漬挪威鮭魚、切片熟酪梨、檸檬瑞可塔抹醬、水波蛋與芝麻葉。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">安平日光大早餐盤</span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 390</span>
+                </div>
+                <p class="menu-desc">義式香草豬肉腸、炒綜合野菇、太陽雙蛋、烤牛番茄、油醋沙拉與酸種麵包。</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 分類二：主菜 -->
+          <div class="menu-panel" id="panel-mains" role="tabpanel" aria-labelledby="tab-mains" hidden>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">檸檬香草烤半雞 <span class="badge-star">招牌</span></span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 480</span>
+                </div>
+                <p class="menu-desc">24 小時香草黃檸檬醃漬烘烤春雞、油封蒜頭、迷迭香烤馬鈴薯與季節時蔬。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">番茄海鮮燉飯 <span class="badge-star">招牌</span></span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 520</span>
+                </div>
+                <p class="menu-desc">安平鮮蝦、淡菜與透抽，搭配番紅花番茄高湯慢燉義大利米，撒上現刨帕瑪森。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">香煎海鱸魚佐酸豆檸檬醬</span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 540</span>
+                </div>
+                <p class="menu-desc">金黃脆皮海鱸魚菲力、地中海酸豆奶油檸檬醬、炙烤櫛瓜與青花筍。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">迷迭香小羊排佐薄荷優格醬</span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 620</span>
+                </div>
+                <p class="menu-desc">炭烤紐西蘭法式羊肩排、自製清爽薄荷希臘優格醬、烤北非小米庫斯庫斯。</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 分類三：甜點與飲品 -->
+          <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" hidden>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">開心果蜂蜜希臘優格杯 <span class="badge-star">招牌</span></span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 220</span>
+                </div>
+                <p class="menu-desc">濃郁手濾希臘優格、西西里烤開心果、台南龍眼花蜜與新鮮無花果切片。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">焦糖無花果瑞可塔起司塔</span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 210</span>
+                </div>
+                <p class="menu-desc">杏仁酥脆塔皮、綿滑檸檬瑞可塔餡、炙燒焦糖無花果與百里香葉。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">橙花蜂蜜檸檬氣泡飲</span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 160</span>
+                </div>
+                <p class="menu-desc">現榨黃檸檬汁、天然橙花純露、龍眼蜜與院子現摘新鮮薄荷葉。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">冰釀橄欖葉清香烏龍</span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 150</span>
+                </div>
+                <p class="menu-desc">南投高山清香烏龍與乾燥橄欖葉低溫冷萃 12 小時，尾韻甘甜回甘。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-head">
+                  <span class="menu-name">海鹽焦糖燕麥拿鐵（熱／冰）</span>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">NT$ 170</span>
+                </div>
+                <p class="menu-desc">中深焙義式雙份濃縮、植物性燕麥奶與安平曬鹽焦糖醬的柔和平衡。</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. 顧客評價 -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header fade-in">
+          <div>
+            <span class="eyebrow">花園裡的笑聲</span>
+            <h2>來自旅人與台南鄰居的評價</h2>
+          </div>
+          <div class="rating-summary">
+            <strong>4.9</strong>
+            <span>／ 5.0 來自 420+ 則真實造訪分享</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card fade-in">
+            <div class="review-stars" aria-label="五顆星評價">★★★★★</div>
+            <blockquote>
+              「一走進安平巷子裡的這座院子就愛上了！陽光透過橄欖樹葉灑在木桌上，北非番茄燉蛋的香料味非常道地，酸種麵包外酥內軟，沾醬吃超滿足。」
+            </blockquote>
+            <footer>
+              <strong>陳品妍</strong>
+              <span>台北旅人 · 週末早午餐</span>
+            </footer>
+          </article>
+
+          <article class="review-card fade-in">
+            <div class="review-stars" aria-label="五顆星評價">★★★★★</div>
+            <blockquote>
+              「帶家裡的柴犬一起來坐戶外區，店員還貼心送上冰涼的水碗。檸檬香草烤半雞皮脆肉嫩，搭配氣泡飲在樹蔭下吹風，完全像在南歐度假。」
+            </blockquote>
+            <footer>
+              <strong>林子軒</strong>
+              <span>台南安平 · 寵物友善用餐</span>
+            </footer>
+          </article>
+
+          <article class="review-card fade-in">
+            <div class="review-stars" aria-label="五顆星評價">★★★★★</div>
+            <blockquote>
+              「很少在台南吃到這麼純粹的地中海料理，希臘沙拉的菲達起司很香濃，最後一定要點開心果優格杯收尾，清爽不甜膩，已經回訪三次了。」
+            </blockquote>
+            <footer>
+              <strong>許雅婷</strong>
+              <span>成大研究生 · 姊妹聚餐</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. 常見問題手風琴 -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro fade-in">
+          <span class="eyebrow">造訪前的小提醒</span>
+          <h2>常見問題</h2>
+          <p>關於訂位、寵物同行、素食選擇與停車資訊，我們整理了大家最常詢問的細節。</p>
+        </div>
+
+        <div class="faq-list fade-in">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>可以帶毛小孩一起來用餐嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>非常歡迎！我們的戶外花園座位區全區寵物友善，備有遮陽傘與免費飲水碗，請為毛孩繫上牽繩即可。室內玻璃屋則僅開放導盲犬進入。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>店內有提供素食（五辛素／奶蛋素／全素）餐點嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>有的。鷹嘴豆泥與烤皮塔餅拼盤為純素可食；北非番茄燉蛋與希臘鄉村沙拉為奶蛋素（可依需求調整去洋蔥）；點餐時告知服務人員，我們都能為您客製調整。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>沒有提前訂位，現場候位吃得到嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>我們每日保留約三分之一的座位給現場來客，但週末及連假 10:00 至 13:00 人潮較多，建議先透過下方表單預約，以免久候。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>附近好停車嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>巷弄內不建議開車進入，汽車可停放於安北路公有停車場或安平古堡周邊收費停車場，步行至餐廳約 3 至 5 分鐘；門口設有少量機車與腳踏車停放區。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>用餐時間有限制嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>平日不限時，歡迎帶本書來享受一整個上午；週末與國定假日客滿時段，用餐時間為 120 分鐘（自入座起算）。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. 訂位表單 -->
+    <section class="section reservation-section" id="reservation">
+      <div class="container">
+        <div class="reservation-card fade-in">
+          <div class="reservation-info">
+            <span class="eyebrow">預約日光餐桌</span>
+            <h2>留下您的訂位資訊</h2>
+            <p>
+              我們會為您保留最合適的窗邊或樹蔭座位。若為 6 位以上團體包場或有特殊慶生需求，歡迎於備註欄告訴我們。
+            </p>
+            <ul class="contact-mini">
+              <li><strong>地址：</strong>台南市安平區安北路 188 巷 12 號</li>
+              <li><strong>電話：</strong>(06) 228-9410</li>
+              <li><strong>營業時間：</strong>週三至週一 08:30 – 16:30（週二公休）</li>
+            </ul>
+          </div>
+
+          <form class="reservation-form" id="reservation-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="res-name">訂位大名 <span class="required">*</span></label>
+                <input type="text" id="res-name" name="name" placeholder="例如：林小姐" required>
+                <span class="field-error" id="err-name" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="res-phone">聯絡電話 <span class="required">*</span></label>
+                <input type="tel" id="res-phone" name="phone" placeholder="例如：0912-345-678" required>
+                <span class="field-error" id="err-phone" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="res-date">用餐日期 <span class="required">*</span></label>
+                <input type="date" id="res-date" name="date" required>
+                <span class="field-error" id="err-date" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="res-time">預約時段 <span class="required">*</span></label>
+                <select id="res-time" name="time" required>
+                  <option value="">請選擇時段</option>
+                  <option value="08:30">08:30（晨光早鳥）</option>
+                  <option value="10:00">10:00（早午餐時段）</option>
+                  <option value="11:30">11:30（午間陽光）</option>
+                  <option value="13:00">13:00（午後慢食）</option>
+                  <option value="14:30">14:30（輕食下午茶）</option>
+                </select>
+                <span class="field-error" id="err-time" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="res-guests">用餐人數 <span class="required">*</span></label>
+                <select id="res-guests" name="guests" required>
+                  <option value="">請選擇人數</option>
+                  <option value="1">1 位</option>
+                  <option value="2">2 位</option>
+                  <option value="3">3 位</option>
+                  <option value="4">4 位</option>
+                  <option value="5">5 位</option>
+                  <option value="6+">6 位以上（請於備註說明）</option>
+                </select>
+                <span class="field-error" id="err-guests" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="res-seating">座位偏好</label>
+                <select id="res-seating" name="seating">
+                  <option value="皆可">由店家安排最適座位</option>
+                  <option value="戶外花園">戶外橄欖樹花園（寵物友善）</option>
+                  <option value="室內玻璃屋">室內陽光玻璃屋</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="res-notes">飲食禁忌或特別備註</label>
+              <textarea id="res-notes" name="notes" rows="3" placeholder="例如：需要兒童椅、攜帶小型犬、慶生小卡、堅果過敏等"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">送出訂位申請</button>
+
+            <div class="form-success" id="form-success" role="status" hidden>
+              <strong>訂位申請已收到！</strong>
+              <p id="form-success-detail"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. 頁尾 -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong class="footer-title">橄欖樹下 L'Olivier Brunch &amp; Garden</strong>
+        <p>在台南安平的陽光花園裡，與微風、植物和地中海料理一起度過溫柔的白日。</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>營業與交通</h3>
+        <ul>
+          <li>台南市安平區安北路 188 巷 12 號</li>
+          <li>週三至週一 08:30 – 16:30</li>
+          <li>每週二花園休園公休</li>
+          <li>訂位專線：(06) 228-9410</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>快速導覽</h3>
+        <ul>
+          <li><a href="#signatures">六道招牌菜</a></li>
+          <li><a href="#about">關於橄欖樹下</a></li>
+          <li><a href="#menu">季節日光菜單</a></li>
+          <li><a href="#reservation">線上預約座位</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 橄欖樹下 L'Olivier Brunch &amp; Garden. 台南安平地中海早午餐花園餐廳。</p>
+      <a href="#top" class="back-to-top">回到頂部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
